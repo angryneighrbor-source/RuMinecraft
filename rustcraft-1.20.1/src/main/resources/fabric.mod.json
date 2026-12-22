@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "rustcraft",
+  "version": "${version}",
+  "name": "RustCraft",
+  "description": "Rust-style co-op mod for Minecraft 1.20.1: TC, upgrades, workbenches, turrets, island monuments, corpses, and autonomous bot raiders.",
+  "authors": [
+    "RustCraft Dev"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.rustcraft.RustCraftAllInOneMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
